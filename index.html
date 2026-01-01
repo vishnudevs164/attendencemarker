@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Marker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Attendance Marker</h1>
+        <div class="add-student">
+            <input type="text" id="student-name" placeholder="Enter student name">
+            <button id="add-student-btn">Add Student</button>
+        </div>
+        <div class="student-list">
+            <h2>Student List</h2>
+            <ul id="students"></ul>
+        </div>
+        <div class="attendance-controls">
+            <button id="save-btn">Save Attendance</button>
+            <button id="reset-btn">Reset Attendance</button>
+        </div>
+        <div class="attendance-history">
+            <h2>Attendance History</h2>
+            <ul id="history"></ul>
+        </div>
+        <div class="attendance-percentage">
+            <h2>Attendance Percentage</h2>
+            <p id="percentage">0%</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
