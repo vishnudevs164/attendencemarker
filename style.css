@@ -1,0 +1,125 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.add-student {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#student-name {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+#add-student-btn {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.student-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.student-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.student-list li:last-child {
+    border-bottom: none;
+}
+
+.attendance-buttons button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    color: white;
+}
+
+.present-btn {
+    background-color: #4CAF50;
+}
+
+.absent-btn {
+    background-color: #f44336;
+}
+
+.attendance-controls {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.attendance-controls button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    color: white;
+    margin: 0 10px;
+}
+
+#save-btn {
+    background-color: #008CBA;
+}
+
+#reset-btn {
+    background-color: #f44336;
+}
+
+.attendance-history ul {
+    list-style: none;
+    padding: 0;
+}
+
+.attendance-history li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.attendance-percentage {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#percentage {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .add-student {
+        flex-direction: column;
+    }
+
+    #student-name {
+        margin-bottom: 10px;
+    }
+}
